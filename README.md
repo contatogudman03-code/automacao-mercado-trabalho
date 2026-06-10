@@ -3,6 +3,9 @@
 Apresentacao HTML5 do Projeto de PALT13 sobre os impactos da automacao no
 mercado de trabalho no Brasil e nos Estados Unidos.
 
+O layout se adapta a computadores em formato horizontal e celulares em formato
+vertical, reorganizando textos, diagramas e cards para cada tamanho de tela.
+
 ## Integrantes
 
 - Arthur Fernandes
@@ -20,4 +23,3 @@ Controles:
 - Setas ou espaco: navegar entre slides
 - `F`: alternar tela cheia
 - `P`: imprimir ou salvar em PDF
-
